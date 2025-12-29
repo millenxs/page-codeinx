@@ -70,6 +70,9 @@
   }
 
   @media screen and (max-width: 768px) {
+	#language-selector {
+		display: none;
+	}
 	.beb2e7as-neue-regular {
 	  font-size: 6vw; /* Ajustado para ser responsivo em telas menores */
 	}
@@ -444,3 +447,14 @@ footer {
 	background-color: #2E4A53;
 	color:#FFF;
 }
+
+#language-select {
+	background-color: #2E4A53;
+	color: rgb(248, 199, 66);
+	border: none;
+	font-size: 3vh;
+  }
+
+  #language-select option {
+	font-size: 2vh;
+  }
